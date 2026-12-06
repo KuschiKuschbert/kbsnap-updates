@@ -1,8 +1,8 @@
 {
- "version": "1.9.6",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.6/KBSnap.exe",
- "sha256": "38f50e063b6bbed41f1da0622709acd561db39bd18608365c9a7bc0e73cfb760",
- "size": 268800,
+ "version": "2.0",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.0/KBSnap.exe",
+ "sha256": "3d4daeb015731f5116f3043c61c1736b00062b92cdb3c92a06abfca60ce7ed34",
+ "size": 283136,
  "paused": false,
- "notes": "Learns when the kitchen computer is usually turned off and suggests earlier times if needed, and takes a last-moment dinner picture when it is turned off early."
+ "notes": "Ragnar\u00f6k: opens folded numbers on the real ODM, learns your screen, checks odd numbers, clearer messages, pictures even if the computer goes off early, What's new."
 }
