@@ -1,8 +1,8 @@
 {
- "version": "1.9.1",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.1/KBSnap.exe",
- "sha256": "a002e5c2339ac68a5eaddc795b9572965cdbddf8b87be79bb47775069b9c99f5",
- "size": 221184,
+ "version": "1.9.2",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.2/KBSnap.exe",
+ "sha256": "1356de71f56600dd4775b50f231514e053c204fa3bfbea252568cf6487d786ea",
+ "size": 256512,
  "paused": false,
- "notes": "First self-updating release: Google and Microsoft sign-in, address chips, problem reports and ideas"
+ "notes": "See the last 7 days, a picture in Check everything, Closed today, next and last report, today's meals by the clock, last week in Monday's email, and a log in plain words."
 }
