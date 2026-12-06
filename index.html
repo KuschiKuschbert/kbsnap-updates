@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Install KBSnap</title>
+<link rel="icon" href="img/icon.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&amp;family=Barlow+Condensed:wght@700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><img src="img/icon.png" alt=""><p class="eyebrow">Kitchen Book · KBSnap</p></header>
+<main>
+<h1>Install KBSnap</h1>
+<p class="lead">KBSnap takes a picture of the cover numbers on the kitchen screen after lunch and dinner and emails one report a day. Do these steps once, on the Windows kitchen screen. It takes about 5 minutes.</p>
+
+<section class="card">
+<div class="step"><span class="num">1</span><h2>Download it</h2></div>
+<p>Open this page on the kitchen screen in Edge or Chrome, then press:</p>
+<p><a class="btn big" href="https://github.com/KuschiKuschbert/kbsnap-updates/releases/latest/download/KBSnap.exe">Download KBSnap for Windows</a></p>
+<p>KBSnap is new and not yet known to Microsoft, so the browser may stop the download. That is normal. Here is how to keep it.</p>
+<p><strong>In Edge</strong> the downloads box says the file isn't commonly downloaded:</p>
+<div class="mock browser" role="img" aria-label="Edge: KBSnap.exe isn't commonly downloaded, with a menu button">
+<div><strong>KBSnap.exe</strong> isn't commonly downloaded. Make sure you trust KBSnap.exe before you open it.</div>
+<div class="row"><span class="wbtn">Delete</span><span class="wbtn ring">··· then Keep</span></div>
+</div>
+<p>Point at the file, press <span class="press">···</span>, then <span class="press">Keep</span>. If Edge asks again, press <span class="press">Show more</span>, then <span class="press">Keep anyway</span>.</p>
+<p><strong>In Chrome</strong> the downloads list says the download is suspicious or may be harmful. Press the arrow or <span class="press">Download suspicious file</span>, then <span class="press">Download</span>.</p>
+<p class="small">If the browser says the download is blocked by your organisation, the venue's IT has turned downloads off on this computer. Ask them to install KBSnap, or copy KBSnap.exe across on a USB stick.</p>
+</section>
+
+<section class="card">
+<div class="step"><span class="num">2</span><h2>Open it</h2></div>
+<p>Open <strong>KBSnap.exe</strong> from the browser's downloads list, or from the Downloads folder. Windows will most likely show a blue box first:</p>
+<div class="mock smart" role="img" aria-label="Windows protected your PC, with More info and then Run anyway">
+<b>Windows protected your PC</b>
+<p>Microsoft Defender SmartScreen prevented an unrecognised app from starting. Running this app might put your PC at risk.</p>
+<p><u class="ring">More info</u></p>
+<p>App: KBSnap.exe<br>Publisher: Unknown publisher</p>
+<div class="row"><span class="wbtn ring">Run anyway</span><span class="wbtn">Don't run</span></div>
+</div>
+<p>Press <span class="press">More info</span>, then <span class="press">Run anyway</span>. Windows shows this because KBSnap does not have a paid publisher certificate. You only see it the first time.</p>
+<p class="small">No Run anyway button? Right-click KBSnap.exe in the Downloads folder, choose <strong>Properties</strong>, tick <strong>Unblock</strong> at the bottom, press OK and open it again. If Windows still refuses, the venue's IT blocks new programs: ask them to allow KBSnap.</p>
+<p>KBSnap copies itself to a safe place on the computer and sets itself to start with Windows. You can delete the downloaded file afterwards.</p>
+</section>
+
+<section class="card">
+<div class="step"><span class="num">3</span><h2>Sign in to send the reports</h2></div>
+<p>The KBSnap window opens. Under <strong>Sign in to send reports</strong>, press the account the venue uses for email: <span class="press">Google</span> for Gmail, <span class="press">Microsoft</span> for Outlook and Microsoft 365, or <span class="press">Other email</span>.</p>
+<img class="shot narrow" src="img/1-setup.webp" width="497" height="850" alt="The KBSnap setup window with Google, Microsoft and Other email buttons">
+<p>The sign-in page opens in the browser. KBSnap never sees the password.</p>
+<p><strong>With Google:</strong> choose the account.</p>
+<img class="shot" src="img/3-choose-account.webp" width="1065" height="420" alt="Google: Choose an account to continue to KBSnap">
+<p>Google may say it hasn't verified KBSnap yet, while Google checks the app. Press <span class="press">Advanced</span>, then <span class="press">Go to KBSnap (unsafe)</span>.</p>
+<img class="shot" src="img/4-not-verified.webp" width="640" height="460" alt="Google hasn't verified this app, with Advanced opened and Go to KBSnap at the bottom">
+<p>Press <span class="press">Continue</span>.</p>
+<img class="shot" src="img/5-sign-in.webp" width="1065" height="472" alt="Google: Sign in to KBSnap, with Continue">
+<p>Tick <span class="press">Send email on your behalf</span>, then press <span class="press">Continue</span>. KBSnap can only send. It never reads your email.</p>
+<img class="shot" src="img/6-allow-send.webp" width="1055" height="700" alt="Google: KBSnap wants access, with Send email on your behalf ticked">
+<p><strong>With Microsoft:</strong> sign in and press <span class="press">Accept</span>. A work account may say <em>Need admin approval</em>: the venue's IT has to approve KBSnap once. Send them this page.</p>
+<p>When the browser says <strong>Signed in</strong>, close that tab and go back to KBSnap.</p>
+</section>
+
+<section class="card">
+<div class="step"><span class="num">4</span><h2>Say where the reports go</h2></div>
+<p>KBSnap now says who it sends as. <strong>Send reports to</strong> already holds that address. Add anyone else who should get the report, such as the head chef and the venue manager.</p>
+<img class="shot narrow" src="img/7-signed-in.webp" width="488" height="840" alt="KBSnap signed in, Sending as kitchen@example.com, with the address in Send reports to">
+<ul>
+<li><strong>Window title contains:</strong> a word from the title of the kitchen screen's covers window, for example its program name.</li>
+<li><strong>Lunch and dinner times:</strong> when the day's covers are final. Dinner waits until the pass is empty, up to the last call.</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="step"><span class="num">5</span><h2>Check everything</h2></div>
+<p>Press <span class="press">Check everything</span>. KBSnap tests each step and sends a short test email. Every line should get a green tick. Fix any line marked <strong>PROBLEM</strong>, then press Check everything again.</p>
+<img class="shot narrow" src="img/8-check-everything.webp" width="492" height="840" alt="KBSnap Check everything, a list of green ticks and one problem">
+<p>Look for the email called <strong>KBSnap check</strong> in the inbox. The first time it may land in spam: mark it as not spam.</p>
+</section>
+
+<section class="card">
+<div class="step"><span class="num">6</span><h2>Save and hide</h2></div>
+<p>Press <span class="press">Save and hide</span>. KBSnap waits in the tray beside the clock, starts with Windows and keeps itself up to date. Leave the kitchen screen on.</p>
+<p>To change something later, click the KB icon in the tray.</p>
+</section>
+
+<section class="card note">
+<h2>Good to know</h2>
+<ul>
+<li>KBSnap stays signed in. If the account's password changes, KBSnap asks you to sign in again.</li>
+<li>Updates install by themselves at a quiet time, never during service.</li>
+<li>What KBSnap does with the account: <a href="https://kuschikuschbert.github.io/leichhardt-kitchen/kbsnap/privacy.html">privacy policy</a>.</li>
+</ul>
+</section>
+</main>
+<footer>KBSnap is part of the Kitchen Book. <a href="https://kuschikuschbert.github.io/leichhardt-kitchen/kbsnap/">About KBSnap</a></footer>
+</body>
+</html>
