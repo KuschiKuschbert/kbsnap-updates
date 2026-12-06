@@ -50,3 +50,32 @@ footer { max-width: 44rem; margin: 0 auto; padding: 0 1rem 2rem; color: var(--mu
 .key { background: #FFF3EB; border-color: #F6CDB5; border-left: 5px solid var(--accent); }
 .key h2 { margin: 0 0 .2rem; font-size: 1.15rem; }
 .tip { margin: .5rem 0; padding: .5rem .75rem; border-left: 4px solid var(--accent); background: #FFF3EB; border-radius: 6px; }
+
+/* More on one screen: pictures side by side, wider page on a big screen, tighter on a phone. */
+.shots { display: grid; gap: .8rem 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); align-items: start; margin: .5rem 0; }
+.shots.two { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+@media (min-width: 760px) { .shots.two { grid-template-columns: 1fr 1fr; } }
+figure { margin: 0; }
+figure p { margin: 0 0 .3rem; }
+.shots .shot, .split .shot { margin: 0; }
+.shots .shot { max-width: 100%; }
+.split .shot.narrow { max-width: 22rem; }
+.shots .shot.narrow { max-width: 26rem; }
+.split { display: grid; gap: .8rem 1.2rem; align-items: start; margin: .5rem 0; }
+@media (min-width: 760px) {
+  .split { grid-template-columns: 1fr 1fr; }
+  .split.wide { grid-template-columns: 2fr 3fr; }
+}
+@media (min-width: 1000px) {
+  .top, main, footer { max-width: 76rem; }
+  main { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; align-items: start; }
+  main > * { grid-column: 1 / -1; }
+  main > .half { grid-column: auto; align-self: stretch; }
+  .intro { max-width: 48rem; }
+}
+@media (max-width: 480px) {
+  .top { padding: .75rem .75rem .25rem; }
+  main { padding: 0 .6rem 2rem; }
+  h1 { font-size: 2.2rem; }
+  .card { padding: .8rem .85rem; margin-bottom: .7rem; }
+}
