@@ -1,8 +1,8 @@
 {
- "version": "1.9.2",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.2/KBSnap.exe",
- "sha256": "1356de71f56600dd4775b50f231514e053c204fa3bfbea252568cf6487d786ea",
+ "version": "1.9.3",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.3/KBSnap.exe",
+ "sha256": "3e15e72a257ef382ac9c3eef040f5e47831b605658c5ac4fd34e42561d4e3187",
  "size": 256512,
  "paused": false,
- "notes": "See the last 7 days, a picture in Check everything, Closed today, next and last report, today's meals by the clock, last week in Monday's email, and a log in plain words."
+ "notes": "Clearer words: the sign-in hint fits, pop-ups say HAVE A LOOK, and Check everything's start-up line is simpler."
 }
