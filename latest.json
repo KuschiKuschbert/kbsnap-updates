@@ -1,8 +1,8 @@
 {
- "version": "1.9.4",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.4/KBSnap.exe",
- "sha256": "3e7467f69ba695f171fa8b50bcb8d577af98245803d90ce0587abfde2e948ceb",
- "size": 260608,
+ "version": "1.9.6",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.6/KBSnap.exe",
+ "sha256": "38f50e063b6bbed41f1da0622709acd561db39bd18608365c9a7bc0e73cfb760",
+ "size": 268800,
  "paused": false,
- "notes": "A message on the kitchen screen before lunch when the ODM is logged out, and Monday's email says which reports went."
+ "notes": "Learns when the kitchen computer is usually turned off and suggests earlier times if needed, and takes a last-moment dinner picture when it is turned off early."
 }
