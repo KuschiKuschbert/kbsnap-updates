@@ -1,8 +1,8 @@
 {
- "version": "1.9.3",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.3/KBSnap.exe",
- "sha256": "3e15e72a257ef382ac9c3eef040f5e47831b605658c5ac4fd34e42561d4e3187",
- "size": 256512,
+ "version": "1.9.4",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.4/KBSnap.exe",
+ "sha256": "3e7467f69ba695f171fa8b50bcb8d577af98245803d90ce0587abfde2e948ceb",
+ "size": 260608,
  "paused": false,
- "notes": "Clearer words: the sign-in hint fits, pop-ups say HAVE A LOOK, and Check everything's start-up line is simpler."
+ "notes": "A message on the kitchen screen before lunch when the ODM is logged out, and Monday's email says which reports went."
 }
