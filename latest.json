@@ -1,0 +1,8 @@
+{
+ "version": "1.9.1",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/1.9.1/KBSnap.exe",
+ "sha256": "a002e5c2339ac68a5eaddc795b9572965cdbddf8b87be79bb47775069b9c99f5",
+ "size": 221184,
+ "paused": false,
+ "notes": "First self-updating release: Google and Microsoft sign-in, address chips, problem reports and ideas"
+}
