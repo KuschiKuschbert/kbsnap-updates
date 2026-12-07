@@ -2,6 +2,13 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.0.1 Ragnarök
+
+- **Sending the day's email again keeps the lunch picture.** Before, "Send today's email now" after the evening email said lunch was "not captured".
+- A setup note no longer shows twice in KBSnap's notes.
+- **Each sent email is noted with Gmail's own number for it**, so a report that seems missing can be found. An email only counts as sent when Gmail confirms it properly.
+- **A saved time that isn't a time** (for example after the settings file was edited by hand) now goes back to KBSnap's usual time, and KBSnap's notes say which one, so you can check it in Settings.
+
 ## 2.0 Ragnarök
 
 - **Opens folded numbers on the real ODM.** If someone folds the covers numbers away, KBSnap taps "<" at the top right and opens them again, also with dockets right up against it, with an empty pass, and at any screen size or Edge zoom.
