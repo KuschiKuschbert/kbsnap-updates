@@ -1,8 +1,8 @@
 {
- "version": "2.0.1",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.0.1/KBSnap.exe",
- "sha256": "e7bfe38f9721b985cd6bca9f202e2b1a28717e359cf72fab86b424ec2e6b75c9",
- "size": 284672,
+ "version": "2.1",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.1/KBSnap.exe",
+ "sha256": "8fd43efe925c1a866dfd24743061bc394fbc9e66fcffea7ff3d818c63e3d830a",
+ "size": 346112,
  "paused": false,
- "notes": "Keeps the lunch picture when the email is sent again, notes Gmail's number for each email, and fixes unreadable saved times."
+ "notes": "Step-by-step setup on a new computer, and closed days each week."
 }

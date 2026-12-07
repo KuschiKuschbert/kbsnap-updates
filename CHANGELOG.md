@@ -2,6 +2,15 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.1 Ragnarök
+
+- **Step-by-step setup.** On a new computer KBSnap now opens a short setup instead of Settings: sign in, who gets the reports, which window is the ODM, how to open it, and when lunch and dinner finish. Each answer shows straight away what KBSnap will do, on a line through the day.
+- **Finds the ODM for you.** Tap it in the list of open windows. KBSnap shows a picture of it and reads the covers numbers, so you know it is the right one.
+- **Opens the ODM the way it is open now**, also as an Edge or Chrome app or with its shortcut. "Try it" opens it and says if it came up with the numbers or at the login screen.
+- **Times from the kitchen's answers.** Tell it when lunch finishes and when the screen goes off; KBSnap works out the picture times, and says so if the answers don't fit together. It suggests the times it has already seen on this computer.
+- **Closed days every week**, for example every Monday. On those days there are no pictures, just a short email at dinner time. "Open again today" in the menu still works.
+- **Remembers where it got to.** A setup closed half way opens at the same step next time. Computers already set up never see it. "Set up KBSnap step by step" in the menu by the clock runs it again.
+
 ## 2.0.1 Ragnarök
 
 - **Sending the day's email again keeps the lunch picture.** Before, "Send today's email now" after the evening email said lunch was "not captured".
