@@ -2,6 +2,13 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.3 Ragnarök
+
+- **Today's card by the clock.** One click on the KB icon opens a card with lunch, dinner and the email: a tick when done, a dot while KBSnap is at it, ! when something needs a look, each with its numbers or what to do. "See the last 7 days" and "Open Settings" are right there. It closes when you click anywhere else.
+- **"CHECK:" in the email's subject** when a picture is missing, a number could not be read or a number looks odd, so you see it in the inbox without opening the email.
+- **See the last 7 days is a proper table.** One row a day, today on top: lunch and dinner items and kitchen minutes, the day's total and when the email went, all from covers.csv, with the 7 days added up underneath (minutes averaged by items). Tap a row, or use the arrow keys, for that day's pictures below. If covers.csv was changed by hand, the picture says what it read and what covers.csv says.
+- **Works with screen readers.** Every box, time, tick, card and the Check everything list now says its name and what it shows, so Narrator and other screen readers can read KBSnap out.
+
 ## 2.2 Ragnarök
 
 From the kitchen council's look at KBSnap.

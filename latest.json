@@ -1,8 +1,8 @@
 {
- "version": "2.2",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.2/KBSnap.exe",
- "sha256": "02b9c0f6cce499f8b2d5fa042a27c14ccac057bafcc735325b053e6fd048eec2",
- "size": 353792,
+ "version": "2.3",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.3/KBSnap.exe",
+ "sha256": "11c25e2bb70f1b3a6b88db820b1b18f301f8f16f89252684ba57159af0e887e2",
+ "size": 371712,
  "paused": false,
- "notes": "Items and last week in the email, clearer screen messages, a shorter menu, fixes for setup and closed days."
+ "notes": "Today's card by the clock, the last 7 days as a table, CHECK: in the subject when something needs a look, screen readers."
 }
