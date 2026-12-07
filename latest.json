@@ -1,8 +1,8 @@
 {
- "version": "2.0",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.0/KBSnap.exe",
- "sha256": "3d4daeb015731f5116f3043c61c1736b00062b92cdb3c92a06abfca60ce7ed34",
- "size": 283136,
+ "version": "2.0.1",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.0.1/KBSnap.exe",
+ "sha256": "e7bfe38f9721b985cd6bca9f202e2b1a28717e359cf72fab86b424ec2e6b75c9",
+ "size": 284672,
  "paused": false,
- "notes": "Ragnar\u00f6k: opens folded numbers on the real ODM, learns your screen, checks odd numbers, clearer messages, pictures even if the computer goes off early, What's new."
+ "notes": "Keeps the lunch picture when the email is sent again, notes Gmail's number for each email, and fixes unreadable saved times."
 }
