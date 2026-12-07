@@ -1,8 +1,8 @@
 {
- "version": "2.1",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.1/KBSnap.exe",
- "sha256": "8fd43efe925c1a866dfd24743061bc394fbc9e66fcffea7ff3d818c63e3d830a",
- "size": 346112,
+ "version": "2.2",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.2/KBSnap.exe",
+ "sha256": "02b9c0f6cce499f8b2d5fa042a27c14ccac057bafcc735325b053e6fd048eec2",
+ "size": 353792,
  "paused": false,
- "notes": "Step-by-step setup on a new computer, and closed days each week."
+ "notes": "Items and last week in the email, clearer screen messages, a shorter menu, fixes for setup and closed days."
 }

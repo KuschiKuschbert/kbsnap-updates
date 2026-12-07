@@ -2,6 +2,23 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.2 Ragnarök
+
+From the kitchen council's look at KBSnap.
+
+- **"Items", the ODM's own word.** The number KBSnap reads is the ODM's "No. of Items", so the email, Settings and the notes now say items, not meals.
+- **The email compares with last week.** "631 items today (lunch 214, dinner 417). Up 48 on last Saturday (583)." Monday's week adds the week before, and its average kitchen time counts a busy day for more than a quiet one.
+- **Dates with the day's name**, like "Sat 5 Dec 2026".
+- **Clearer dockets note:** "2 dockets were still open at 21:30, so the dinner numbers may not have them yet."
+- **The kitchen screen messages start with WAITING, DONE or PROBLEM**, and a problem is red. While dinner is waiting, the slim strip is used until the pass is known clear, so no docket is covered. The sign-in strip only shows when the kitchen is quiet (before 11:00, or the hour after lunch).
+- **The KB icon by the clock** has a tick when all is good and ! when something needs a look, not only a colour.
+- **A shorter menu by the clock.** The everyday things first, the rest under More. "Send today's email now" and "Exit KBSnap" ask first.
+- **A usual closed day that trades after all** (a function) still gets its numbers: KBSnap looks at the ODM once at dinner time and sends them if it shows items.
+- **Lunch ends only moves by itself** once the same early reset is seen on two days, not after one odd reading.
+- **A weekly "still running" note to the KBSnap maker**, so a venue that goes quiet is noticed. Turn it off with problem reports in More settings.
+- Fixed: a setup stopped half way now opens again at the same step (before, it could count as finished). Fixed: no "sent late" email for a usual closed day when the computer was off.
+- Settings shows just the version number. The data line at the bottom of the email is still there for a later reader, but out of sight.
+
 ## 2.1 Ragnarök
 
 - **Step-by-step setup.** On a new computer KBSnap now opens a short setup instead of Settings: sign in, who gets the reports, which window is the ODM, how to open it, and when lunch and dinner finish. Each answer shows straight away what KBSnap will do, on a line through the day.
