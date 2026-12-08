@@ -2,7 +2,7 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
-## 2.6 Ragnarök (being built, not published yet)
+## 2.6 Ragnarök
 
 Easier setup, public holidays and a screen off all day (council, 9 Dec 2026).
 - **Public holidays (Queensland):** under the weekday tiles in setup and in More settings, "Public holidays (Queensland): open on all 13. Kept each year." Each is open until you tap Closed, and the choice is kept by name, so next year's Christmas Day stays closed. Worked out by the same rules as the Kitchen Book. Open again today works on a holiday set Closed too.
