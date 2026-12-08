@@ -2,6 +2,18 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.6 Ragnarök (being built, not published yet)
+
+Easier setup, public holidays and a screen off all day (council, 9 Dec 2026).
+- **Public holidays (Queensland):** under the weekday tiles in setup and in More settings, "Public holidays (Queensland): open on all 13. Kept each year." Each is open until you tap Closed, and the choice is kept by name, so next year's Christmas Day stays closed. Worked out by the same rules as the Kitchen Book. Open again today works on a holiday set Closed too.
+- **Christmas Eve, evening only:** set Closed, KBSnap takes the lunch picture as usual, takes no dinner picture and sends the email at dinner time. The subject says "closed this evening", never DINNER LOST. The KB icon's menu has Open tonight after all.
+- **Coming up:** two days before a public holiday the email ends with a quiet line: "Coming up: Christmas Day, Fri 25 Dec: closed, as set."
+- **A public holiday left open with no ODM all day:** the email says "Australia Day: the ODM was not open all day, so no numbers", and how to set it Closed. No LUNCH LOST and no report to the KBSnap maker. A logged-out ODM is still LUNCH LOST.
+- **Setup finds the ODM by its numbers:** Find the ODM reads the open windows and ticks the one that shows Current Shift Stats (SHOWS THE NUMBERS). One Next. It also keeps the program's name, for example Microsoft Edge.
+- **A renamed ODM:** when its saved name finds nothing, KBSnap looks once at the windows of that program, quietly, never bringing one forward and never opening a second ODM while one shows the numbers. Exactly one showing them: the picture is taken, the email's subject starts CHECK and names the window, and Today's card says Check the ODM with one button, Use this window from now on. Two or none: ODM not found, as before. Never KBSnap's own report email.
+- **The screen off all day:** the late email says when, from Windows' own record ("off from 21:42 Tue to 10:12 Thu"), not "may have been off". Today's card shows one quiet line about it for two days, with no "!". In the last 7 days, Closed that day marks such a day closed, says who and when, and can be taken back. Two open days off in a row: one report to the KBSnap maker.
+- Nothing new on the kitchen screen.
+
 ## 2.5 Ragnarök
 
 By finger: the kitchen screen is a touch screen, so every window is sized for a wet finger.
