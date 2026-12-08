@@ -2,6 +2,42 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.5 Ragnarök (being built, not published yet)
+
+By finger: the kitchen screen is a touch screen, so every window is sized for a wet finger.
+- **The KB icon by the clock:** one tap opens Today's card, a tap closes it; two quick taps give the card too, never Settings over the dockets. The menu rows are taller.
+- **Today's card:** 48 px buttons. Before lunch it says how last night went. After Send by with no email yet, an orange Send today's email now. Mark today closed is a quiet row at the bottom; a closed day says Closed today.
+- **Settings:** 600 wide, today in one line in the header, every address in full with a one-tap x and Undo, the times as tiles with a picker (an hour, then a minute), Not saved yet on a changed time, Close and Save in a bar that never scrolls. Save says what it saved. It closes itself after 10 untouched minutes when nothing is unsaved.
+- **More settings:** Sign out lives here and asks first. The ticks are 56 px boxes. Lunch service starts uses the picker.
+- **The last 7 days:** opens on Last night, beside the week: the day's sentence and both pictures, bigger; a tap shows one big. The email column says sent, sent late, not sent or closed, and why only from what KBSnap kept. Close in the bar, Esc closes, and it closes itself after 10 minutes.
+- **Questions:** the question is the heading. Where a slip costs the night's email (Close KBSnap, Mark closed, Sign out) the safe choice is on Enter and the button names the cost. The X on "Save the changes?" keeps the window open.
+- **Setup and Check everything:** 48 px buttons in a bar, the picker on the time steps; Check everything fits at 150 % and says first who gets the test email.
+
+## 2.4 Ragnarök (being built, not published yet)
+
+- **Dinner sends the newest numbers.** From Dinner picture from KBSnap takes a picture every 2 minutes and sends the email at Send by with the newest one. It no longer sends early when the pass looks empty: on 5 Dec it sent 417 items at 21:05, and the ODM ended on 427. A lower number after the ODM starts again never replaces a higher one.
+- **Turned off before Send by:** KBSnap takes one fresh picture as the computer goes off, even when it already has one, and the report goes when the computer is next on.
+- The kitchen screen keeps the slim strip until Send by, whatever the pass shows. Settings, the setup steps and Today's card say "the newest goes at 21:30" instead of "when the pass is empty".
+- **The kitchen screen stays clear unless a cook must act.** At dinner one quiet charcoal line: leave this screen on, nothing to do, sends by 21:30. When the email has gone, a green line: you can turn off the screen.
+- **Before lunch: log in to the ODM.** If the ODM is logged out from half an hour before lunch service (11:00 for an 11:30 start; Lunch service starts is in More settings), an orange strip at the bottom says so. A tap hides it until half an hour before the lunch picture.
+- **From half an hour before each picture, a problem is red.** On the ODM's own login page, or with no ODM open, a full note at the top: there are no dockets to cover. Anything else KBSnap could not read stays a taller strip at the bottom, never over dockets. A tap hides it for 5 minutes and KBSnap looks again at once; it looks every 2 minutes while a note shows.
+- **No strip about the folded covers box.** KBSnap taps "<" itself. Only when that tap fails in the lunch window does a red strip ask someone to tap it.
+- **One status everywhere.** The KB icon, its menu, Settings and Today's card read the same lines. A lunch picture with nothing read is never "On schedule": still trying in the window, then "Lunch numbers lost". Each line says who acts: Head chef, Cooks, Lost today or Nothing to do. Closed today has its own grey mark, never a tick. Yesterday's email that has not gone stays in view. An orange state on the icon has a mark now too, not only a colour.
+- **Sign in again where you see it.** A stopped email sign-in shows on Today's card (its main button is Sign in again) and in Settings at 1, with Sign in again. On the kitchen screen one quiet line before 11:00 names the head chef.
+- **The email says what was lost.** The subject reads "LUNCH LOST (ODM logged out)" when that is what KBSnap saw, and the email starts with a red box: what was lost and what to do next time. A number not read is in red.
+- **Ask before losing work.** The Settings X asks to save changed times or addresses (it used to drop them). Closed today asks first. The two "now" buttons left More settings; they are still in the KB icon's More menu, which asks.
+- One name for each thing: the Current Shift Stats numbers, ODM goes to dinner, Problem.
+- Includes 2.3.2's clearer names below (held back to go out together).
+
+## 2.3.2 Ragnarök (held, goes out with 2.4)
+
+- **Clearer names for the four times in Settings**, so a chef can tell what each one does:
+  - **Lunch picture from** (was Lunch from): KBSnap starts trying for the lunch picture.
+  - **ODM goes to dinner** (was Lunch ends): the minute the ODM switches to the dinner shift and its numbers go back to zero. The lunch picture is taken just before. It is not the end of lunch service.
+  - **Dinner picture from** (was Dinner from): KBSnap starts taking dinner pictures.
+  - **Send by** (was Last call): the email goes at this time with the newest picture. It is not last orders.
+- The line under the times, the kitchen screen's waiting message, the log and the notes that say which time to change use the same names. The times themselves do not change.
+
 ## 2.3.1 Ragnarök
 
 - **A covered ODM still gives its numbers.** KBSnap takes its pictures quietly, without touching the screen. If that picture shows nothing of the ODM and another window covers it, KBSnap brings the ODM forward for a moment, takes the picture again and puts the other window back. Edge does not draw a page that is hidden, so before, a covered ODM could give a dark picture with no numbers.
