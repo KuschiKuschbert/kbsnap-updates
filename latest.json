@@ -1,8 +1,8 @@
 {
- "version": "2.3.1",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.3.1/KBSnap.exe",
- "sha256": "f999de86222b88e9b06d1cf19980ad899a74f457e9ed3536daecad8db5ec712b",
- "size": 372736,
+ "version": "2.5",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.5/KBSnap.exe",
+ "sha256": "82ece1acfac9d84a7ef57af53e9bb753b46cd4941634d526cc779c27f7d6cfd8",
+ "size": 427008,
  "paused": false,
- "notes": "A covered ODM still gives its numbers; the whole ODM screen is kept when the numbers are not on it; today's card shows long lines in full."
+ "notes": "Every window by finger; the kitchen screen only speaks up when a cook must act; dinner sends the newest numbers at Send by (includes 2.4)"
 }
