@@ -1,9 +1,0 @@
-{
- "version": "2.6",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.6/KBSnap.exe",
- "sha256": "0307466fe20c3aa019ecc0fbd133b46cba7f9c45102a03c02c4a528e02fa4f3d",
- "size": 456192,
- "paused": false,
- "notes": "Queensland public holidays, setup finds the ODM by its numbers, a renamed ODM is marked CHECK, and Windows own times when the screen was off all day",
- "from": "2026-12-08T19:33:44Z"
-}

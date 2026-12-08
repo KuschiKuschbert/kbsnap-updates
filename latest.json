@@ -1,8 +1,8 @@
 {
- "version": "2.5",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.5/KBSnap.exe",
- "sha256": "82ece1acfac9d84a7ef57af53e9bb753b46cd4941634d526cc779c27f7d6cfd8",
- "size": 427008,
+ "version": "2.6",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.6/KBSnap.exe",
+ "sha256": "0307466fe20c3aa019ecc0fbd133b46cba7f9c45102a03c02c4a528e02fa4f3d",
+ "size": 456192,
  "paused": false,
- "notes": "Every window by finger; the kitchen screen only speaks up when a cook must act; dinner sends the newest numbers at Send by (includes 2.4)"
+ "notes": "Queensland public holidays, setup finds the ODM by its numbers, a renamed ODM is marked CHECK, and Windows own times when the screen was off all day"
 }
