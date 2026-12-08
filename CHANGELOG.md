@@ -2,6 +2,12 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.3.1 Ragnarök
+
+- **A covered ODM still gives its numbers.** KBSnap takes its pictures quietly, without touching the screen. If that picture shows nothing of the ODM and another window covers it, KBSnap brings the ODM forward for a moment, takes the picture again and puts the other window back. Edge does not draw a page that is hidden, so before, a covered ODM could give a dark picture with no numbers.
+- **When the covers numbers are not on the ODM, the picture shows the whole ODM screen**, not a cut-out of where the box should be. So the email and See the last 7 days show what was on screen instead (logged out, another page, a pop-up), and what to fix.
+- Today's card by the clock shows all of a long line, such as what to do when the lunch numbers could not be read. Before, the end was cut off.
+
 ## 2.3 Ragnarök
 
 - **Today's card by the clock.** One click on the KB icon opens a card with lunch, dinner and the email: a tick when done, a dot while KBSnap is at it, ! when something needs a look, each with its numbers or what to do. "See the last 7 days" and "Open Settings" are right there. It closes when you click anywhere else.
