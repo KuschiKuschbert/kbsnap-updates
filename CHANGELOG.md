@@ -2,7 +2,7 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
-## 2.5 Ragnarök (being built, not published yet)
+## 2.5 Ragnarök
 
 By finger: the kitchen screen is a touch screen, so every window is sized for a wet finger.
 - **The KB icon by the clock:** one tap opens Today's card, a tap closes it; two quick taps give the card too, never Settings over the dockets. The menu rows are taller.
@@ -13,7 +13,7 @@ By finger: the kitchen screen is a touch screen, so every window is sized for a 
 - **Questions:** the question is the heading. Where a slip costs the night's email (Close KBSnap, Mark closed, Sign out) the safe choice is on Enter and the button names the cost. The X on "Save the changes?" keeps the window open.
 - **Setup and Check everything:** 48 px buttons in a bar, the picker on the time steps; Check everything fits at 150 % and says first who gets the test email.
 
-## 2.4 Ragnarök (being built, not published yet)
+## 2.4 Ragnarök (went out in 2.5)
 
 - **Dinner sends the newest numbers.** From Dinner picture from KBSnap takes a picture every 2 minutes and sends the email at Send by with the newest one. It no longer sends early when the pass looks empty: on 5 Dec it sent 417 items at 21:05, and the ODM ended on 427. A lower number after the ODM starts again never replaces a higher one.
 - **Turned off before Send by:** KBSnap takes one fresh picture as the computer goes off, even when it already has one, and the report goes when the computer is next on.
@@ -29,7 +29,7 @@ By finger: the kitchen screen is a touch screen, so every window is sized for a 
 - One name for each thing: the Current Shift Stats numbers, ODM goes to dinner, Problem.
 - Includes 2.3.2's clearer names below (held back to go out together).
 
-## 2.3.2 Ragnarök (held, goes out with 2.4)
+## 2.3.2 Ragnarök (went out in 2.5)
 
 - **Clearer names for the four times in Settings**, so a chef can tell what each one does:
   - **Lunch picture from** (was Lunch from): KBSnap starts trying for the lunch picture.
