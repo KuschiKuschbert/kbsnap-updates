@@ -2,6 +2,10 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.8.1 Ragnarök
+
+- **The venue's download has its right name.** 2.8 named Leichhardt's download with a hidden character on the end, so its link did not work. Nothing changes on the kitchen PC.
+
 ## 2.8 Ragnarök
 
 The venue comes with the download. Nothing changes for the chef or for Leichhardt.
