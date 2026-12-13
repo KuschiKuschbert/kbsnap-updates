@@ -1,8 +1,8 @@
 {
- "version": "2.9",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.9/KBSnap.exe",
- "sha256": "e2df0ae03e62dc95232f38d08987a9cd41a9811a70583fd6647065bafaff39fe",
- "size": 489472,
+ "version": "2.10",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.10/KBSnap.exe",
+ "sha256": "1d920516328e20e46a719b0ff57a53b40754a144631ca97d01a4b46083d17f79",
+ "size": 493568,
  "paused": false,
- "notes": "Screen readers and UI Automation can press every button"
+ "notes": "Dinner email once service has settled, quiet copies for the Kitchen Book, a correction if service ran on."
 }

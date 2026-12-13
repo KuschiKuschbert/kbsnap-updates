@@ -2,6 +2,14 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.10 Ragnarök
+
+The dinner email goes once service has settled, and catches the tail.
+- **Settled send.** From Dinner picture from, KBSnap looks every 2 minutes. When the pass is clear and the meal count has not changed on 3 looks in a row, the email goes then, not at Send by. A docket or a higher count starts the 3 again. Never before Dinner picture from. Send by is still the latest time. Set Dinner picture from to 21:00 to send as close to 9 as service allows.
+- **Quiet copies for the Kitchen Book.** From the dinner picture time, each readable count that is higher than the last goes to the book's own mailbox alone (Also send a copy to), never to the chef's inbox. The settled email replaces it, since the book keeps the newest. So a PC switched off at 21:10 still leaves a number.
+- **A correction if service ran on.** After the email, KBSnap looks every 5 minutes until 22:00. Any rise updates the book quietly. A rise of 5 or more items also sends an "Updated:" email to the chef. A lower count never replaces it.
+- **The screen switched off.** From the Dinner picture time, KBSnap takes the last picture as the computer closes and tries to send the email right then. If the screen goes off before service has finished, the email says PARTIAL.
+
 ## 2.9 Ragnarök
 
 Every button can be found and pressed by a screen reader. Nothing changes on screen for the chef.
