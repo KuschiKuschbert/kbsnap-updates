@@ -1,8 +1,8 @@
 {
- "version": "2.8.1",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.8.1/KBSnap.exe",
- "sha256": "1aa9ac65b0ad7167b3fd91aec0df41e522a09b92cd9eba3ad9bee30f47d584b3",
- "size": 463872,
+ "version": "2.9",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.9/KBSnap.exe",
+ "sha256": "e2df0ae03e62dc95232f38d08987a9cd41a9811a70583fd6647065bafaff39fe",
+ "size": 489472,
  "paused": false,
- "notes": "The venue's download has its right name (2.8 added a hidden character). Nothing changes on the kitchen PC."
+ "notes": "Screen readers and UI Automation can press every button"
 }

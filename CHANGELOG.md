@@ -2,6 +2,12 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.9 Ragnarök
+
+Every button can be found and pressed by a screen reader. Nothing changes on screen for the chef.
+- **Screen readers and UI Automation.** Every button, link, tick box and time in Settings, More settings, Check everything, the last 7 days, the question boxes, Today's card and setup has a name and can be pressed. So can the time picker's hours and minutes and the x on each address.
+- **The keyboard.** Tab reaches the addresses (Delete removes one), Today's x and Mark today closed, the setup links and the day's pictures. Enter or Space presses them. In the time picker the arrow keys move and Enter puts the time in. An orange ring shows where the keyboard is, only when a key is used.
+
 ## 2.8.1 Ragnarök
 
 - **The venue's download has its right name.** 2.8 named Leichhardt's download with a hidden character on the end, so its link did not work. Nothing changes on the kitchen PC.
