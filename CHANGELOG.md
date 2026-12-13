@@ -2,6 +2,13 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.7 Ragnarök
+
+Step 1 of putting the kitchen's numbers in the Kitchen Book. Nothing changes for the chef.
+- **Also send a copy to.** One address that also gets each daily report (and a late one), as a blind copy, so the chef's email looks exactly the same. Empty by default: then nothing changes. In More settings, beside the new **Venue** box.
+- **The venue in the hidden data line.** Each report's line for a program now names the venue: `KBSnap data v1: pc=JVLEI132; venue=leichhardt; day=...`. Everything else in the line is as before.
+- **Set by the KBSnap maker, not by hand.** The venue and the copy address come from the KBSnap maker's signed venue list, read soon after KBSnap starts and every 6 hours. Nobody changes the kitchen PC. Typed in More settings, they stay as typed.
+
 ## 2.6 Ragnarök
 
 Easier setup, public holidays and a screen off all day (council, 9 Dec 2026).

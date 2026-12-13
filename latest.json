@@ -1,8 +1,8 @@
 {
- "version": "2.6",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.6/KBSnap.exe",
- "sha256": "0307466fe20c3aa019ecc0fbd133b46cba7f9c45102a03c02c4a528e02fa4f3d",
- "size": 456192,
+ "version": "2.7",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.7/KBSnap.exe",
+ "sha256": "bb9b9cf1271d4ad363fc6736e82d01e1fde57f22328ed89f424a7dffff115bca",
+ "size": 462336,
  "paused": false,
- "notes": "Queensland public holidays, setup finds the ODM by its numbers, a renamed ODM is marked CHECK, and Windows own times when the screen was off all day"
+ "notes": "The venue in each report's data line, and Also send a copy to (a blind copy for the Kitchen Book), set by the maker's signed venue list."
 }
