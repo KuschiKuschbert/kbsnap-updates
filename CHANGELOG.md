@@ -2,6 +2,12 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.8 Ragnarök
+
+The venue comes with the download. Nothing changes for the chef or for Leichhardt.
+- **Each venue's Kitchen Book gives its own KBSnap,** named for the venue, for example KBSnap-leichhardt.exe. Opened on a new kitchen PC, it knows its venue and where the book's copy goes. Nothing to type.
+- **Nothing is changed that was already set.** A venue typed in More settings or set by the KBSnap maker stays. More settings says where the venue came from.
+
 ## 2.7 Ragnarök
 
 Step 1 of putting the kitchen's numbers in the Kitchen Book. Nothing changes for the chef.

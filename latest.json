@@ -1,8 +1,8 @@
 {
- "version": "2.7",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.7/KBSnap.exe",
- "sha256": "bb9b9cf1271d4ad363fc6736e82d01e1fde57f22328ed89f424a7dffff115bca",
- "size": 462336,
+ "version": "2.8",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.8/KBSnap.exe",
+ "sha256": "14984bf86c06bedd8f639142bcfda30ef222ab115d2f5a9ddc8c6ca54782f87d",
+ "size": 463872,
  "paused": false,
- "notes": "The venue in each report's data line, and Also send a copy to (a blind copy for the Kitchen Book), set by the maker's signed venue list."
+ "notes": "The venue comes with the download: each venue's Kitchen Book gives KBSnap-<venue>.exe, so a new kitchen PC knows its venue with nothing typed."
 }
