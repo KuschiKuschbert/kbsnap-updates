@@ -2,6 +2,10 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.11 Ragnarök
+
+- **The line for the Kitchen Book now shows in the email,** as one small grey line just above the KBSnap line at the bottom. Gmail took the hidden copy of it out of the copy it delivers to the book's mailbox, so the book never got the numbers. The hidden copy stays too. Nothing else changes for the chef.
+
 ## 2.10 Ragnarök
 
 The dinner email goes once service has settled, and catches the tail.
