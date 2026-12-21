@@ -2,6 +2,10 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.11.1 Ragnarök
+
+- **Send a picture of the ODM to the KBSnap maker.** The KB icon by the clock, More, Send a picture of the ODM to the KBSnap maker. One tap sends a picture of the ODM as it is now, with the words Windows read on it, from the venue's own email. It never taps the ODM. Use it while the ODM shows its login page, so KBSnap's next version can learn to log it back in from the real page. Nothing else changes for the chef.
+
 ## 2.11 Ragnarök
 
 - **The line for the Kitchen Book now shows in the email,** as one small grey line just above the KBSnap line at the bottom. Gmail took the hidden copy of it out of the copy it delivers to the book's mailbox, so the book never got the numbers. The hidden copy stays too. Nothing else changes for the chef.

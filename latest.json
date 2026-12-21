@@ -1,8 +1,8 @@
 {
- "version": "2.11",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.11/KBSnap.exe",
- "sha256": "58706e6911b480c6f5ea1066bd6aa0b23c142c0d3d7aa6c837a8af62bc5c0753",
- "size": 494080,
+ "version": "2.11.1",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.11.1/KBSnap.exe",
+ "sha256": "124df001d041592bae16d1a7171c73067bf6f550d59d9f0280714f13a0a58dbb",
+ "size": 508928,
  "paused": false,
- "notes": "The line for the Kitchen Book also shows as small grey text in the email, so it reaches the book's mailbox. Nothing else changes for the chef."
+ "notes": "Send a picture of the ODM to the KBSnap maker, from More in the KB icon menu."
 }
