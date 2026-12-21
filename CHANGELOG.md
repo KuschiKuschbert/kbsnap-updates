@@ -2,6 +2,14 @@
 
 Newest first. Every version is named after an event in Norse mythology, in the order of the old stories: from the making of the world to Ragnarök.
 
+## 2.12 Ragnarök
+
+The ODM logs itself back in, and a second ODM screen at the venue sends no email.
+- **KBSnap logs the ODM back in.** When the ODM shows "Last time you logged in with" and the grey bar with the padlock, KBSnap taps the bar, at any time of day. It waits until nobody has touched the screen for 10 seconds, taps at most 3 times a day and never within 3 minutes of its last tap. It never taps "Not your account?" or the X. If its tap does not work, or the ODM logs out again within 10 minutes, a red note on the screen asks a cook to tap the grey bar. Tapping the note hides it for 5 minutes. Settings, More settings: **Log the ODM back in by itself** (on by default).
+- **The email says when the ODM was logged out.** A lost lunch says "the ODM was logged out at 11:53". If KBSnap could not log it back in, a quiet line at the end says so. On Mondays a line says how often it logged out last week and who logged it back in.
+- **One screen sends, the others keep their ODM logged in.** Setup step 1 now asks "Does this screen send the daily report?". On a second ODM screen, tap **No, another screen sends it**: that screen sends no email, takes no pictures for the report and only keeps its ODM logged in. Its card by the clock says so. If the KBSnap maker's venue list already names it, setup says so on the first page. Settings, More settings: **Send the daily report from this screen** and **This screen's name** (for example Kitchen ODM 2).
+- **The screen's name in the line for the Kitchen Book,** so the book can tell which screen sent a report.
+
 ## 2.11.1 Ragnarök
 
 - **Send a picture of the ODM to the KBSnap maker.** The KB icon by the clock, More, Send a picture of the ODM to the KBSnap maker. One tap sends a picture of the ODM as it is now, with the words Windows read on it, from the venue's own email. It never taps the ODM. Use it while the ODM shows its login page, so KBSnap's next version can learn to log it back in from the real page. Nothing else changes for the chef.

@@ -1,8 +1,8 @@
 {
- "version": "2.11.1",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.11.1/KBSnap.exe",
- "sha256": "124df001d041592bae16d1a7171c73067bf6f550d59d9f0280714f13a0a58dbb",
- "size": 508928,
+ "version": "2.12",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.12/KBSnap.exe",
+ "sha256": "26994afcdcf3ce09d494fb9bb29db31f38fbf7d79614a95ebee5fe51d2217807",
+ "size": 529408,
  "paused": false,
- "notes": "Send a picture of the ODM to the KBSnap maker, from More in the KB icon menu."
+ "notes": "The ODM logs itself back in when it logs out (it taps the grey bar with the padlock). A second ODM screen at a venue can only keep its ODM logged in and send no email: setup asks, or More settings, Send the daily report from this screen."
 }
