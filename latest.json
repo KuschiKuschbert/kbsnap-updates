@@ -1,8 +1,8 @@
 {
- "version": "2.15",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.15/KBSnap.exe",
- "sha256": "195d4997681629ed2d8756a8ac703284d96f6daa6d29d2bf1f6a7bf0328c5df1",
- "size": 545280,
+ "version": "2.16",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.16/KBSnap.exe",
+ "sha256": "ba137afad4d54b754c5fcb9fe56ff3285cd7d56911a75cc3ef9fee2145f81bd6",
+ "size": 550400,
  "paused": false,
- "notes": "Windows waits for a readable lunch or dinner picture at shutdown. Helpers keep it locally. Includes saved-login learning and masked logout diagnostics."
+ "notes": "URGENT: an update the antivirus refuses no longer stops KBSnap. It checks that Windows lets a new version run before changing anything, and that going back worked."
 }
