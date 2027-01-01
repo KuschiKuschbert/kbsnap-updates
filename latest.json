@@ -1,8 +1,8 @@
 {
- "version": "2.17",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.17/KBSnap.exe",
- "sha256": "a9520fb334baeb76977c9d46cd6a98cc00f7e370d05fe8d2a3079b3635039a59",
- "size": 556032,
+ "version": "2.18",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.18/KBSnap.exe",
+ "sha256": "51ff6f4e540e556f649a8a3ff8212e7e179b36e6593e98b01ebb64827bba47f5",
+ "size": 557056,
  "paused": false,
- "notes": "A new version has to stay open for 20 seconds before the one that works closes. No more 10-minute task: KBSnap starts with the computer and opens itself again after an error."
+ "notes": "ODM reset history now has its own space above Check everything and More settings, even after reopening Settings."
 }

@@ -15,16 +15,16 @@ Newest first. Every version is named after an event in Norse mythology, in the o
 - **Going back is checked.** If a new version does not start, KBSnap makes sure the one before is really back, and says so plainly if it is not.
 - **Every build is checked with Microsoft Defender before it goes out.**
 
-## 2.15 Ragnarök (went out in 2.17)
+## 2.15 Ragnarök (went out in 2.18)
 
 - At lunch and dinner close, KBSnap asks Windows to wait for a readable ODM picture. If saving fails, show the shift numbers and try shutting down again. Helper screens keep a local copy only.
 
-## 2.14 Ragnarök (went out in 2.17)
+## 2.14 Ragnarök (went out in 2.18)
 
 - Each screen remembers which part of the saved login bar worked. After a failed tap it waits for a cook. It skips failed targets for the rest of the day. If both fail, it waits for manual recovery. A slow recovery can clear the last miss.
 - With automatic login on, the daily report shows the learned position and counts automatic and other recoveries separately. A blank or loading page no longer counts as success.
 
-## 2.13 Ragnarök (went out in 2.17)
+## 2.13 Ragnarök (went out in 2.18)
 
 - All venues now email the KBSnap maker a masked picture of the saved login bar and its location when the ODM logs out. This defaults on and needs problem reports enabled and a signed-in sending account. Each screen tries once per logout, up to three times a day. Turn it off under **More settings > Email a masked ODM logout picture**.
 
