@@ -1,8 +1,8 @@
 {
- "version": "2.16",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.16/KBSnap.exe",
- "sha256": "ba137afad4d54b754c5fcb9fe56ff3285cd7d56911a75cc3ef9fee2145f81bd6",
- "size": 550400,
+ "version": "2.17",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.17/KBSnap.exe",
+ "sha256": "a9520fb334baeb76977c9d46cd6a98cc00f7e370d05fe8d2a3079b3635039a59",
+ "size": 556032,
  "paused": false,
- "notes": "URGENT: an update the antivirus refuses no longer stops KBSnap. It checks that Windows lets a new version run before changing anything, and that going back worked."
+ "notes": "A new version has to stay open for 20 seconds before the one that works closes. No more 10-minute task: KBSnap starts with the computer and opens itself again after an error."
 }
