@@ -1,8 +1,8 @@
 {
- "version": "2.12",
- "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.12/KBSnap.exe",
- "sha256": "26994afcdcf3ce09d494fb9bb29db31f38fbf7d79614a95ebee5fe51d2217807",
- "size": 529408,
+ "version": "2.15",
+ "url": "https://raw.githubusercontent.com/KuschiKuschbert/kbsnap-updates/main/versions/2.15/KBSnap.exe",
+ "sha256": "195d4997681629ed2d8756a8ac703284d96f6daa6d29d2bf1f6a7bf0328c5df1",
+ "size": 545280,
  "paused": false,
- "notes": "The ODM logs itself back in when it logs out (it taps the grey bar with the padlock). A second ODM screen at a venue can only keep its ODM logged in and send no email: setup asks, or More settings, Send the daily report from this screen."
+ "notes": "Windows waits for a readable lunch or dinner picture at shutdown. Helpers keep it locally. Includes saved-login learning and masked logout diagnostics."
 }
